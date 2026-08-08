@@ -4,7 +4,7 @@ import OpenAI from "openai";
 import { PINNED_CHAT_MODEL, RECOMMENDED_MAX_TOKENS } from "./const.js";
 
 /** Pinned model string — the id Patchbase agent_only should rename. */
-export const MODEL = "deepseek-chat";
+export const MODEL = "deepseek.v3.2";
 
 export function createClient(apiKey: string): OpenAI {
   return new OpenAI({

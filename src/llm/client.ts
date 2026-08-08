@@ -1,9 +1,9 @@
 /** One-shot ticket answering via DeepSeek's OpenAI-compatible API. */
 import OpenAI from "openai";
 
-import { LEGACY_MODEL, RECOMMENDED_MAX_TOKENS } from "./const.js";
+import { PINNED_CHAT_MODEL, RECOMMENDED_MAX_TOKENS } from "./const.js";
 
-/** Pinned legacy alias — the string Patchbase agent_only should rename. */
+/** Pinned model string — the id Patchbase agent_only should rename. */
 export const MODEL = "deepseek-chat";
 
 export function createClient(apiKey: string): OpenAI {
@@ -25,4 +25,4 @@ export async function answerTicket(apiKey: string, question: string): Promise<st
 }
 
 /** Re-export so callers that only import client get the same pin. */
-export { LEGACY_MODEL };
+export { PINNED_CHAT_MODEL };

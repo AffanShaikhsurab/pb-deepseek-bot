@@ -10,8 +10,8 @@ import { answerWithParams } from "../src/llm/params.js";
 
 /**
  * Structure-only tests: green BEFORE and AFTER an agent renames the model id.
- * Do not hard-assert MODEL === "deepseek-chat" — agent_only may swap it to
- * deepseek.v3.2 (Bedrock) while these stay green.
+ * Do not hard-assert MODEL against the legacy string — agent_only may swap it
+ * to the Bedrock Converse id while these stay green.
  */
 function fakeClient(sent: Record<string, unknown>[]): OpenAI {
   return {
